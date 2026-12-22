@@ -264,7 +264,8 @@
       "additionalProperties": true,
       "hackoladeMeta": {
         "validationErrors": {}
-      }
+      },
+      "code": "vas"
     },
     {
       "bucketId": "2e99ed00-9287-11e8-b7ec-6ff3feb0dda1",
@@ -809,7 +810,7 @@
   "appTarget": "CASSANDRA",
   "creationTS": "2018-07-28T16:54:02.126Z",
   "GUID": "d461eae0-9286-11e8-b7ec-6ff3feb0dda1",
-  "lastModifTS": "2026-12-22T12:13:18.111Z",
+  "lastModifTS": "2026-12-22T12:13:32.555Z",
   "persistenceSchemaVersion": "9",
   "description": "",
   "comments": "",
@@ -881,7 +882,7 @@
           }
         ],
         "collapsedNodes": [],
-        "activeRelationship": "a4f723ab-e06a-4fbd-af31-65285e41b853",
+        "activeRelationship": "",
         "activeRelationshipFields": {
           "childField": [],
           "parentField": []
