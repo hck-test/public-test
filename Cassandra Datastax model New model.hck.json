@@ -215,6 +215,11 @@
           ],
           "GUID": "5f1c72fa-c4fd-4f82-bb42-614bf53d99ce",
           "code": "ttttt",
+          "dependencies": [
+            "2e924be3-9287-11e8-b7ec-6ff3feb0dda1"
+          ],
+          "required": true,
+          "static": true,
           "error": {}
         }
       ],
@@ -713,7 +718,7 @@
   "appTarget": "CASSANDRA",
   "creationTS": "2018-07-28T16:54:02.126Z",
   "GUID": "d461eae0-9286-11e8-b7ec-6ff3feb0dda1",
-  "lastModifTS": "2026-12-22T12:11:39.582Z",
+  "lastModifTS": "2026-12-22T12:11:55.280Z",
   "persistenceSchemaVersion": "9",
   "description": "",
   "comments": "",
