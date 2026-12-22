@@ -130,7 +130,6 @@
           "type": "ascending"
         }
       ],
-      "collation": {},
       "tableOptions": {
         "GUID": "71a66aa0-b986-11eb-a0ff-ab8ba21162b6"
       },
@@ -215,7 +214,6 @@
           "type": ""
         }
       ],
-      "collation": {},
       "tableOptions": {
         "GUID": "71a691b0-b986-11eb-a0ff-ab8ba21162b6"
       },
@@ -225,7 +223,7 @@
       "hackoladeMeta": {
         "validationErrors": {}
       },
-      "SecIndxs": []
+      "code": "vas"
     },
     {
       "bucketId": "2e99ed00-9287-11e8-b7ec-6ff3feb0dda1",
@@ -349,7 +347,6 @@
           "type": ""
         }
       ],
-      "collation": {},
       "tableOptions": {
         "GUID": "71a6b8c0-b986-11eb-a0ff-ab8ba21162b6"
       },
@@ -448,7 +445,6 @@
           "type": ""
         }
       ],
-      "collation": {},
       "tableOptions": {
         "GUID": "71a6b8c1-b986-11eb-a0ff-ab8ba21162b6"
       },
@@ -478,7 +474,6 @@
         "a": 1
       },
       "show": true,
-      "indexes": [],
       "replStrategy": "SimpleStrategy",
       "addFieldsToBucket": true,
       "isPlugin": true,
@@ -494,7 +489,7 @@
   "relationships": [
     {
       "GUID": "467d7ef0-9287-11e8-b7ec-6ff3feb0dda1",
-      "name": "fk videos.videoid to video_event.videoid",
+      "name": "111",
       "description": "",
       "comments": "",
       "relationshipType": "Foreign Key",
@@ -523,20 +518,20 @@
         "dataType": "",
         "shape": [
           {
-            "x": 1464,
-            "y": 1237
+            "x": 1510,
+            "y": 1551
           },
           {
-            "x": 1402.5,
-            "y": 1237
+            "x": 1448.5,
+            "y": 1551
           },
           {
-            "x": 1402.5,
-            "y": 1119.5
+            "x": 1448.5,
+            "y": 1433.5
           },
           {
-            "x": 1341,
-            "y": 1119.5
+            "x": 1387,
+            "y": 1433.5
           }
         ],
         "sides": [
@@ -544,11 +539,14 @@
           "right"
         ]
       },
-      "isActivated": true
+      "isActivated": true,
+      "hackoladeMeta": {
+        "validationErrors": {}
+      }
     },
     {
       "GUID": "4bc08ab0-9287-11e8-b7ec-6ff3feb0dda1",
-      "name": "fk video_users.username to video_event.username",
+      "name": "wa12",
       "description": "",
       "comments": "",
       "relationshipType": "Foreign Key",
@@ -577,20 +575,20 @@
         "dataType": "",
         "shape": [
           {
-            "x": 1464,
-            "y": 1278
+            "x": 1510,
+            "y": 1592
           },
           {
-            "x": 1395.5,
-            "y": 1278
+            "x": 1441.5,
+            "y": 1592
           },
           {
-            "x": 1395.5,
-            "y": 1316.5
+            "x": 1441.5,
+            "y": 1630.5
           },
           {
-            "x": 1327,
-            "y": 1316.5
+            "x": 1373,
+            "y": 1630.5
           }
         ],
         "sides": [
@@ -598,11 +596,14 @@
           "right"
         ]
       },
-      "isActivated": true
+      "isActivated": true,
+      "hackoladeMeta": {
+        "validationErrors": {}
+      }
     },
     {
       "GUID": "4f390fa0-9287-11e8-b7ec-6ff3feb0dda1",
-      "name": "fk videos.videoid to video_rating.videoid",
+      "name": "sda12",
       "description": "",
       "comments": "",
       "relationshipType": "Foreign Key",
@@ -631,20 +632,27 @@
         "dataType": "",
         "shape": [
           {
-            "x": 1454.9676616915422,
-            "y": 1075.7773631840796
+            "x": 1463.9676616915422,
+            "y": 1213
           },
           {
-            "x": 1341,
-            "y": 1075.7773631840796
+            "x": 1350,
+            "y": 1213
+          },
+          {
+            "x": 1350,
+            "y": 1354
           }
         ],
         "sides": [
           "left",
-          "right"
+          "top"
         ]
       },
-      "isActivated": true
+      "isActivated": true,
+      "hackoladeMeta": {
+        "validationErrors": {}
+      }
     }
   ],
   "users": [],
@@ -671,9 +679,9 @@
     "2e929a05-9287-11e8-b7ec-6ff3feb0dda1": "tags",
     "2e929a08-9287-11e8-b7ec-6ff3feb0dda1": "videoid",
     "2e99ed00-9287-11e8-b7ec-6ff3feb0dda1": "videodb",
-    "467d7ef0-9287-11e8-b7ec-6ff3feb0dda1": "fk videos.videoid to video_event.videoid",
-    "4bc08ab0-9287-11e8-b7ec-6ff3feb0dda1": "fk video_users.username to video_event.username",
-    "4f390fa0-9287-11e8-b7ec-6ff3feb0dda1": "fk videos.videoid to video_rating.videoid",
+    "467d7ef0-9287-11e8-b7ec-6ff3feb0dda1": "111",
+    "4bc08ab0-9287-11e8-b7ec-6ff3feb0dda1": "wa12",
+    "4f390fa0-9287-11e8-b7ec-6ff3feb0dda1": "sda12",
     "0e7d7ecb-8448-4b5d-8b51-3204452a0fd4": "tax"
   },
   "definitions": {
@@ -693,13 +701,15 @@
   },
   "sources": [],
   "decorativeSymbols": [],
+  "businessGlossaries": [],
+  "businessGlossaryTerms": [],
   "dbVersion": "4.x",
   "dbVendor": "Cassandra",
   "appTarget": "CASSANDRA",
   "creationTS": "2018-07-28T16:54:02.126Z",
   "GUID": "d461eae0-9286-11e8-b7ec-6ff3feb0dda1",
-  "lastModifTS": "2025-05-19T14:07:43.137Z",
-  "persistenceSchemaVersion": "8",
+  "lastModifTS": "2026-12-22T12:15:37.978Z",
+  "persistenceSchemaVersion": "9",
   "description": "",
   "comments": "",
   "author": "",
@@ -707,7 +717,7 @@
   "isCreatedByPlugin": true,
   "pluginInformation": {
     "pluginName": "Cassandra",
-    "pluginVersion": "0.2.12",
+    "pluginVersion": "0.2.26",
     "pluginEngineVersion": "1.0.0"
   },
   "hackoladeMeta": {
@@ -716,7 +726,7 @@
     }
   },
   "applicationInformation": {
-    "version": "8.1.7"
+    "version": "9.1.1"
   },
   "syncId": "d461eae0-9286-11e8-b7ec-6ff3feb0dda1",
   "settings": {
@@ -725,32 +735,32 @@
         "erd": [
           {
             "GUID": "2e9224d2-9287-11e8-b7ec-6ff3feb0dda1",
-            "x": 1464,
-            "y": 1196,
+            "x": 1510,
+            "y": 1510,
             "width": 303,
             "height": 123,
             "color": {}
           },
           {
             "GUID": "2e924be1-9287-11e8-b7ec-6ff3feb0dda1",
-            "x": 1454.9676616915422,
-            "y": 1045.516169154229,
-            "width": 300,
-            "height": 87,
+            "x": 1463.9676616915422,
+            "y": 1189.516169154229,
+            "width": 305,
+            "height": 122,
             "color": {}
           },
           {
             "GUID": "2e9272f2-9287-11e8-b7ec-6ff3feb0dda1",
-            "x": 1055,
-            "y": 1228,
+            "x": 1101,
+            "y": 1542,
             "width": 272,
             "height": 177,
             "color": {}
           },
           {
             "GUID": "2e929a02-9287-11e8-b7ec-6ff3feb0dda1",
-            "x": 1040,
-            "y": 1040,
+            "x": 1086,
+            "y": 1354,
             "width": 301,
             "height": 159,
             "color": {}
@@ -764,8 +774,8 @@
         },
         "buckets": [
           {
-            "x": 1000,
-            "y": 1000,
+            "x": 1022,
+            "y": 1125.516169154229,
             "GUID": "2e99ed00-9287-11e8-b7ec-6ff3feb0dda1"
           }
         ],
