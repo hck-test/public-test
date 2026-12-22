@@ -75,10 +75,7 @@
           ],
           "isActivated": true,
           "fakerFunction": "faker.date.past()",
-          "error": {},
-          "childRelationships": [
-            "a4f723ab-e06a-4fbd-af31-65285e41b853"
-          ]
+          "error": {}
         },
         {
           "name": "videoid",
@@ -201,45 +198,6 @@
             "2e929a02-9287-11e8-b7ec-6ff3feb0dda1",
             "2e929a08-9287-11e8-b7ec-6ff3feb0dda1"
           ]
-        },
-        {
-          "name": "faxtrt",
-          "hackoladeMeta": {},
-          "isActivated": true,
-          "exclusiveMinimum": true,
-          "exclusiveMaximum": true,
-          "primaryKey": false,
-          "mode": "bigint",
-          "childType": "numeric",
-          "type": "numeric",
-          "compositeKey": [
-            "compositePartitionKey",
-            "compositeClusteringKey"
-          ],
-          "GUID": "5f1c72fa-c4fd-4f82-bb42-614bf53d99ce",
-          "code": "ttttt",
-          "dependencies": [
-            "2e924be3-9287-11e8-b7ec-6ff3feb0dda1"
-          ],
-          "required": true,
-          "static": true,
-          "error": {
-            "enum": true,
-            "enums": false
-          },
-          "enum": [
-            "AA",
-            "BB",
-            "CC"
-          ],
-          "comments": "Test 123",
-          "relationshipType": "Foreign Key",
-          "foreignCollection": "2e9224d2-9287-11e8-b7ec-6ff3feb0dda1",
-          "foreignField": [
-            "2e9224d2-9287-11e8-b7ec-6ff3feb0dda1",
-            "2e9224d6-9287-11e8-b7ec-6ff3feb0dda1"
-          ],
-          "parentRelationship": "a4f723ab-e06a-4fbd-af31-65285e41b853"
         }
       ],
       "type": "object",
@@ -695,62 +653,6 @@
       "hackoladeMeta": {
         "validationErrors": {}
       }
-    },
-    {
-      "name": "1111",
-      "relationshipType": "Foreign Key",
-      "parentField": [
-        [
-          "2e9224d2-9287-11e8-b7ec-6ff3feb0dda1",
-          "2e9224d6-9287-11e8-b7ec-6ff3feb0dda1"
-        ]
-      ],
-      "parentCardinality": "1",
-      "childField": [
-        [
-          "2e924be1-9287-11e8-b7ec-6ff3feb0dda1",
-          "5f1c72fa-c4fd-4f82-bb42-614bf53d99ce"
-        ]
-      ],
-      "isActivated": true,
-      "childCardinality": "1..n",
-      "parentCollection": "2e9224d2-9287-11e8-b7ec-6ff3feb0dda1",
-      "childCollection": "2e924be1-9287-11e8-b7ec-6ff3feb0dda1",
-      "GUID": "a4f723ab-e06a-4fbd-af31-65285e41b853",
-      "code": "fk_video_event_video_timestamp_to_video_rating_ttttt",
-      "hackoladeMeta": {
-        "validationErrors": {}
-      },
-      "hackoladeStyles": {
-        "GUID": "f9805ea3-99ff-4c85-aa2c-90827e64e848",
-        "autoPositioning": true,
-        "type": "Orthogonal",
-        "thickness": 2,
-        "color": "#79c4ff",
-        "dataType": "",
-        "shape": [
-          {
-            "x": 1616.4676616915422,
-            "y": 1311.516169154229
-          },
-          {
-            "x": 1616.4676616915422,
-            "y": 1410.7580845771145
-          },
-          {
-            "x": 1661.5,
-            "y": 1410.7580845771145
-          },
-          {
-            "x": 1661.5,
-            "y": 1510
-          }
-        ],
-        "sides": [
-          "bottom",
-          "top"
-        ]
-      }
     }
   ],
   "users": [],
@@ -780,9 +682,7 @@
     "467d7ef0-9287-11e8-b7ec-6ff3feb0dda1": "111",
     "4bc08ab0-9287-11e8-b7ec-6ff3feb0dda1": "wa12",
     "4f390fa0-9287-11e8-b7ec-6ff3feb0dda1": "sda12",
-    "0e7d7ecb-8448-4b5d-8b51-3204452a0fd4": "tax",
-    "5f1c72fa-c4fd-4f82-bb42-614bf53d99ce": "faxtrt",
-    "a4f723ab-e06a-4fbd-af31-65285e41b853": "1111"
+    "0e7d7ecb-8448-4b5d-8b51-3204452a0fd4": "tax"
   },
   "definitions": {
     "type": "definitions",
@@ -808,7 +708,7 @@
   "appTarget": "CASSANDRA",
   "creationTS": "2018-07-28T16:54:02.126Z",
   "GUID": "d461eae0-9286-11e8-b7ec-6ff3feb0dda1",
-  "lastModifTS": "2026-12-22T12:15:32.626Z",
+  "lastModifTS": "2026-12-22T12:15:37.978Z",
   "persistenceSchemaVersion": "9",
   "description": "",
   "comments": "",
