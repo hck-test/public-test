@@ -203,22 +203,23 @@
           "name": "new_column",
           "hackoladeMeta": {},
           "isActivated": true,
+          "exclusiveMinimum": false,
+          "exclusiveMaximum": false,
           "primaryKey": false,
-          "mode": "text",
-          "subtype": "string",
-          "childType": "char",
-          "type": "string",
+          "mode": "integer",
+          "childType": "numeric",
+          "type": "numeric",
           "compositeKey": [
             "compositePartitionKey",
             "compositeClusteringKey"
           ],
           "compositePartitionKey": false,
           "compositeClusteringKey": false,
-          "GUID": "5f1c72fa-c4fd-4f82-bb42-614bf53d99ce",
           "error": {
             "name": false,
             "code": false
-          }
+          },
+          "GUID": "5f1c72fa-c4fd-4f82-bb42-614bf53d99ce"
         }
       ],
       "type": "object",
@@ -716,7 +717,7 @@
   "appTarget": "CASSANDRA",
   "creationTS": "2018-07-28T16:54:02.126Z",
   "GUID": "d461eae0-9286-11e8-b7ec-6ff3feb0dda1",
-  "lastModifTS": "2026-12-22T12:11:13.761Z",
+  "lastModifTS": "2026-12-22T12:11:19.750Z",
   "persistenceSchemaVersion": "9",
   "description": "",
   "comments": "",
